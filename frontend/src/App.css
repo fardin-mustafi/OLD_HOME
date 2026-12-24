@@ -1,0 +1,131 @@
+
+/* ======================================
+   PENDING APPROVAL PAGE
+====================================== */
+
+.pending-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #f0f7f3, #e8f2eb);
+  font-family: inherit;
+}
+
+/* PENDING CARD */
+
+.pending-card {
+  width: 100%;
+  max-width: 480px;
+  padding: 48px 38px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #e6eee8;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 12px 40px rgba(20, 70, 55, 0.09);
+}
+
+/* ICON */
+
+.pending-icon {
+  width: 82px;
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 23px;
+  border-radius: 50%;
+  background: #edf5ee;
+  font-size: 42px;
+}
+
+/* LABEL */
+
+.pending-card .form-label {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #4c8a64;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+}
+
+/* HEADING */
+
+.pending-card h1 {
+  margin: 12px 0;
+  color: #285e4b;
+  font-size: 27px;
+  font-weight: 750;
+  line-height: 1.3;
+}
+
+/* DESCRIPTION */
+
+.pending-card p {
+  margin: 14px 0 28px;
+  color: #718078;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* BUTTON */
+
+.pending-link {
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background: #347a58;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.pending-link:hover {
+  background: #285e45;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(52, 122, 88, 0.18);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 480px) {
+
+  .pending-page {
+    padding: 18px;
+  }
+
+  .pending-card {
+    padding: 38px 23px;
+    border-radius: 14px;
+  }
+
+  .pending-icon {
+    width: 72px;
+    height: 72px;
+    font-size: 36px;
+  }
+
+  .pending-card h1 {
+    font-size: 23px;
+  }
+
+  .pending-card p {
+    font-size: 12px;
+  }
+
+  .pending-link {
+    width: 100%;
+  }
+
+}
