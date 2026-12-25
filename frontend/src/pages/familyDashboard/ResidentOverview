@@ -1,0 +1,66 @@
+import { UserRound, BedDouble, HeartPulse, Droplet } from "lucide-react";
+import { resident } from "./familyData";
+
+export default function ResidentOverview() {
+  return (
+    <section className="family-card" id="resident">
+      <div className="section-heading">
+        <div>
+          <h2>Resident Overview</h2>
+          <p>Personal information and current status</p>
+        </div>
+        <UserRound size={23} />
+      </div>
+
+      <div className="resident-profile">
+        <img
+          src={resident.image}
+          alt={resident.name}
+          className="resident-image"
+        />
+
+        <div className="resident-details">
+          <h3>{resident.name}</h3>
+          <span className="status-badge">
+            {resident.healthStatus}
+          </span>
+          <p>Resident of OLD_HOME</p>
+        </div>
+      </div>
+
+      <div className="resident-info-grid">
+        <div className="info-item">
+          <UserRound />
+          <div>
+            <small>Age</small>
+            <strong>{resident.age} Years</strong>
+          </div>
+        </div>
+
+        <div className="info-item">
+          <BedDouble />
+          <div>
+            <small>Room Number</small>
+            <strong>{resident.room}</strong>
+          </div>
+        </div>
+
+        <div className="info-item">
+          <Droplet />
+          <div>
+            <small>Blood Group</small>
+            <strong>{resident.bloodGroup}</strong>
+          </div>
+        </div>
+
+        <div className="info-item">
+          <HeartPulse />
+          <div>
+            <small>Health Status</small>
+            <strong>{resident.healthStatus}</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
