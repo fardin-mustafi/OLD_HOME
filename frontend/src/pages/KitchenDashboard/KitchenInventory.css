@@ -1,0 +1,158 @@
+.ki-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+  margin-bottom: 18px;
+}
+
+.ki-stats button {
+  padding: 15px 17px;
+  border: 1px solid #e5ece7;
+  border-radius: 10px;
+  background: #fff;
+  color: #788b80;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ki-stats button.selected {
+  border-color: #9fc5aa;
+  background: #f3faf5;
+}
+
+.ki-stats span,
+.ki-stats strong {
+  display: block;
+}
+
+.ki-stats span {
+  font-size: 10px;
+}
+
+.ki-stats strong {
+  margin-top: 8px;
+  color: #285a42;
+  font-size: 22px;
+}
+
+.ki-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ki-tools select {
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #dfe9e2;
+  border-radius: 7px;
+  background: #fff;
+  color: #547363;
+  font: inherit;
+  font-size: 11px;
+}
+
+.ki-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.ki-table {
+  width: 100%;
+  min-width: 800px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.ki-table th {
+  padding: 12px;
+  background: #f7faf8;
+  color: #82958a;
+  font-size: 9px;
+  letter-spacing: .4px;
+  white-space: nowrap;
+}
+
+.ki-table td {
+  padding: 12px;
+  border-top: 1px solid #edf1ee;
+  color: #657d70;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.ki-item-name,
+.ki-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.ki-item-name {
+  color: #385e4a;
+  font-weight: 700;
+}
+
+.ki-status {
+  display: inline-flex;
+  padding: 5px 8px;
+  border-radius: 20px;
+  background: #e5f3ea;
+  color: #37785c;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.ki-status.low-stock {
+  background: #fff4df;
+  color: #a87828;
+}
+
+.ki-status.out-of-stock {
+  background: #fff0ee;
+  color: #bf5b50;
+}
+
+.ki-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 8px;
+  border: 1px solid #dde7e0;
+  border-radius: 6px;
+  background: #fff;
+  color: #4d8064;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.ki-actions button.delete {
+  color: #b65b50;
+}
+
+.ki-empty {
+  padding: 28px 12px;
+  color: #82958a;
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  .ki-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .ki-tools {
+    width: 100%;
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .ki-tools label,
+  .ki-tools select {
+    width: 100%;
+    max-width: none;
+  }
+}

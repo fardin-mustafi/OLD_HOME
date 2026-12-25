@@ -1,0 +1,76 @@
+.kg-password-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.kg-password-row > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.kg-password-row strong {
+  color: #42644e;
+  font-size: 12px;
+}
+
+.kg-password-row span {
+  color: #96a198;
+  font-size: 10px;
+}
+
+.kg-password-button {
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 7px;
+  background: #347a58;
+  color: #fff;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.kg-password-input {
+  display: flex;
+  margin-top: 7px;
+  border: 1px solid #dfe9e2;
+  border-radius: 7px;
+  background: #fbfdfc;
+}
+
+.kg-password-input input {
+  width: 100%;
+  min-width: 0;
+  padding: 11px 12px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #345b48;
+  font: inherit;
+}
+
+.kg-password-input button {
+  display: grid;
+  place-items: center;
+  padding: 0 11px;
+  border: 0;
+  background: transparent;
+  color: #6d8174;
+  cursor: pointer;
+}
+
+.kg-feedback {
+  margin: 14px 0 0;
+  color: #4b8064;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .kg-password-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

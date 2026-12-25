@@ -1,0 +1,41 @@
+.resident-meals-page { display: flex; flex-direction: column; gap: 18px; }
+.resident-page-heading h2 { margin: 7px 0 5px; color: #244b3b; font-size: 27px; }
+.resident-page-heading p { margin: 0; color: #899a90; font-size: 15px; }
+.resident-meal-notice { display: flex; align-items: flex-start; gap: 10px; padding: 14px 16px; border: 1px solid #dcebe0; border-radius: 10px; background: #f6fbf7; color: #557568; font-size: 13px; line-height: 1.5; }
+.resident-meal-notice svg { min-width: 20px; color: #39775e; }
+.resident-meals-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, .85fr); gap: 16px; align-items: start; }
+.resident-meal-form,.resident-menu-card { padding: 21px; border: 1px solid #e5ece8; border-radius: 12px; background: #fff; box-shadow: 0 3px 12px rgba(30,75,55,.035); }
+.resident-form-title { display: flex; align-items: center; gap: 12px; padding-bottom: 16px; margin-bottom: 17px; border-bottom: 1px solid #edf1ee; }
+.resident-form-title > span { display: grid; width: 43px; height: 43px; place-items: center; border-radius: 11px; background: #e4f2eb; color: #39775e; }
+.resident-form-title h3 { margin: 0 0 4px; color: #315b4a; font-size: 17px; }
+.resident-form-title p { margin: 0; color: #899a90; font-size: 12px; }
+.resident-form-field { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; color: #49675a; font-size: 13px; font-weight: 650; }
+.resident-form-field input,.resident-form-field select,.resident-form-field textarea { width: 100%; min-height: 46px; box-sizing: border-box; padding: 10px 12px; border: 1px solid #dfe8e3; border-radius: 8px; background: #fff; color: #405e50; font: inherit; font-size: 13px; }
+.resident-form-field textarea { resize: vertical; }
+.resident-form-field input:focus,.resident-form-field select:focus,.resident-form-field textarea:focus { border-color: #75a78b; outline: 3px solid #39775e12; }
+.resident-optional { color: #98a69e; font-size: 11px; font-weight: 400; }
+.resident-selected-meal { display: flex; flex-direction: column; gap: 5px; padding: 12px; margin: -5px 0 15px; border-radius: 8px; background: #f7faf8; }
+.resident-selected-meal strong { color: #315b4a; font-size: 13px; }
+.resident-selected-meal span { color: #71837a; font-size: 12px; }
+.resident-selected-meal small { color: #899a90; font-size: 11px; }
+.resident-primary-button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 0 18px; border: 0; border-radius: 8px; background: #39775e; color: #fff; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; transition: .2s ease; }
+.resident-primary-button:hover { background: #285b46; }
+.resident-primary-button:disabled { opacity: .55; cursor: not-allowed; }
+.resident-saved-choice,.resident-inline-success,.resident-inline-error { display: flex; align-items: center; gap: 7px; margin: 0 0 12px; font-size: 12px; }
+.resident-saved-choice,.resident-inline-success { color: #39775e; }
+.resident-inline-error { color: #b94a42; }
+.resident-menu-card-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-bottom: 15px; border-bottom: 1px solid #edf1ee; }
+.resident-menu-card-heading h3 { margin: 0; color: #315b4a; font-size: 17px; }
+.resident-menu-card-heading span { color: #899a90; font-size: 11px; }
+.resident-menu-options { display: flex; flex-direction: column; }
+.resident-menu-options > button { display: flex; align-items: center; gap: 11px; padding: 13px 0; border: 0; border-bottom: 1px solid #edf1ee; background: transparent; color: #39775e; text-align: left; cursor: pointer; }
+.resident-menu-options > button > span:nth-child(2) { flex: 1; min-width: 0; }
+.resident-menu-option-icon { display: grid; width: 38px; height: 38px; min-width: 38px; place-items: center; border-radius: 9px; background: #eaf4ef; }
+.resident-menu-options strong,.resident-menu-options small { display: block; }
+.resident-menu-options strong { color: #365d4b; font-size: 13px; }
+.resident-menu-options small { margin-top: 5px; color: #89968f; font-size: 11px; }
+.resident-menu-options > button.resident-menu-option-selected { color: #285a46; }
+.resident-menu-options > button.resident-menu-option-selected .resident-menu-option-icon { background: #dcefe4; }
+.resident-menu-reminder { margin: 14px 0 0; color: #899a90; font-size: 11px; line-height: 1.5; }
+@media (max-width: 850px) { .resident-meals-layout { grid-template-columns: 1fr; } }
+@media (max-width: 550px) { .resident-meal-form,.resident-menu-card { padding: 16px; } .resident-primary-button { width: 100%; } }

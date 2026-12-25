@@ -1,0 +1,26 @@
+.family-booking-page { display: flex; flex-direction: column; gap: 18px; }
+.family-booking-page .family-page-intro h2 { margin: 6px 0 4px; color: #294d3f; font-size: 22px; }
+.family-booking-page .family-page-intro p { margin: 0; color: #899a90; font-size: 12px; }
+.family-booking-layout { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(220px, .8fr); gap: 15px; align-items: start; }
+.family-booking-form,.family-booking-info { padding: 20px; border: 1px solid #e6ede9; border-radius: 10px; background: #fff; }
+.family-booking-heading { display: flex; align-items: center; gap: 11px; padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px solid #edf1ef; }
+.family-booking-icon { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 10px; background: #eaf4ef; color: #39775e; }
+.family-booking-heading h3,.family-booking-info h3 { margin: 0; color: #315746; font-size: 14px; }
+.family-booking-heading p { margin: 4px 0 0; color: #899a90; font-size: 10px; }
+.family-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.family-form-field { display: flex; flex-direction: column; gap: 7px; margin-bottom: 14px; color: #49675a; font-size: 10px; font-weight: 600; }
+.family-form-field input,.family-form-field select { width: 100%; height: 39px; box-sizing: border-box; padding: 0 11px; border: 1px solid #dfe8e3; border-radius: 7px; background: #fff; color: #405e50; font: inherit; font-size: 11px; }
+.family-form-field input[readonly] { background: #f6f9f7; color: #75887e; }
+.family-booking-form .family-primary-button { margin-top: 3px; }
+.family-form-error,.family-form-success { display: flex; align-items: center; gap: 7px; margin: 0 0 12px; font-size: 11px; }
+.family-form-error { color: #b94a42; }
+.family-form-success { color: #39775e; }
+.family-booking-info { background: #f7faf8; }
+.family-booking-info h3 { margin-top: 8px; }
+.family-booking-info > p { margin: 10px 0 17px; color: #7e9087; font-size: 11px; line-height: 1.6; }
+.family-booking-info > div { display: flex; flex-direction: column; gap: 5px; padding: 12px 0; border-top: 1px solid #e7eeea; }
+.family-booking-info > div strong { color: #899a90; font-size: 9px; font-weight: 600; }
+.family-booking-info > div span { color: #355b4b; font-size: 11px; font-weight: 600; }
+.family-booking-info > div small { color: #899a90; font-size: 10px; }
+@media (max-width: 760px) { .family-booking-layout { grid-template-columns: 1fr; } }
+@media (max-width: 500px) { .family-booking-form,.family-booking-info { padding: 15px; } .family-form-row { grid-template-columns: 1fr; gap: 0; } }

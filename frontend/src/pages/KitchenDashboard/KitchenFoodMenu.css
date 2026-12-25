@@ -1,0 +1,27 @@
+.kf-status-button {
+  padding: 6px 9px;
+  border: 0;
+  border-radius: 12px;
+  background: #e5f3ea;
+  color: #37785c;
+  font: inherit;
+  font-size: 9px;
+  cursor: pointer;
+}
+
+.kf-status-button.draft {
+  background: #f4f2e8;
+  color: #9a7b44;
+}
+
+.kf-empty {
+  grid-column: 1 / -1;
+  color: #87978e;
+  font-size: 12px;
+}
+
+.kf-feedback {
+  margin: 0 0 14px;
+  color: #b94a42;
+  font-size: 12px;
+}
