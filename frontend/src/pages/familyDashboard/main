@@ -1,0 +1,183 @@
+import {
+  LayoutDashboard,
+  UserRound,
+  HeartPulse,
+  Utensils,
+  CalendarDays,
+  LogOut,
+  Bell,
+  Menu,
+} from "lucide-react";
+
+import { useState } from "react";
+import { useNavigate } from "react-router-dom";
+
+import ResidentOverview from "./ResidentOverview";
+import HealthUpdates from "./HealthUpdates";
+import MealInformation from "./MealInformation";
+import VisitsAppointments from "./VisitsAppointments";
+
+import { resident, activities } from "./familyData";
+
+import "./FamilyDashboard.css";
+
+export default function FamilyDashboard() {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const navigate = useNavigate();
+
+  const menuItems = [
+    { label: "Dashboard", icon: LayoutDashboard, id: "dashboard" },
+    { label: "Resident Overview", icon: UserRound, id: "resident" },
+    { label: "Health Updates", icon: HeartPulse, id: "health" },
+    { label: "Meal Information", icon: Utensils, id: "meals" },
+    { label: "Visits & Appointments", icon: CalendarDays, id: "visits" },
+  ];
+
+  const goToSection = (id: string) => {
+    if (id === "dashboard") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      document.getElementById(id)?.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
+    }
+
+    setMenuOpen(false);
+  };
+
+  return (
+    <div className="family-dashboard">
+      <aside className={`family-sidebar ${menuOpen ? "open" : ""}`}>
+        <div className="brand">
+          <div className="brand-icon">O</div>
+          <div>
+            <h2>OLD_HOME</h2>
+            <span>Family Portal</span>
+          </div>
+        </div>
+
+        <p className="nav-heading">MENU</p>
+
+        <nav>
+          {menuItems.map((item) => {
+            const Icon = item.icon;
+
+            return (
+              <button
+                className="nav-item"
+                key={item.id}
+                onClick={() => goToSection(item.id)}
+              >
+                <Icon size={19} />
+                {item.label}
+              </button>
+            );
+          })}
+        </nav>
+
+        <div className="sidebar-bottom">
+          <button
+            className="nav-item logout-button"
+            onClick={() => navigate("/login")}
+          >
+            <LogOut size={19} />
+            Logout
+          </button>
+        </div>
+      </aside>
+
+      <main className="family-main">
+        <header className="topbar">
+          <button
+            className="mobile-menu"
+            onClick={() => setMenuOpen(!menuOpen)}
+            aria-label="Toggle menu"
+          >
+            <Menu />
+          </button>
+
+          <div>
+            <h2>Family Dashboard</h2>
+            <p>Welcome back! Here's your resident's update.</p>
+          </div>
+
+          <div className="topbar-profile">
+            <Bell size={21} />
+            <img src={resident.image} alt="Profile" />
+            <div>
+              <strong>Family Member</strong>
+              <small>My Account</small>
+            </div>
+          </div>
+        </header>
+
+        <div className="dashboard-content" id="dashboard">
+          <div className="welcome-section">
+            <h1>Welcome to OLD_HOME!</h1>
+            <p>
+              Stay connected with {resident.name}'s daily
+              care and wellbeing.
+            </p>
+          </div>
+
+          <div className="overview-cards">
+            <div className="overview-card">
+              <UserRound />
+              <span>Resident</span>
+              <h3>{resident.name}</h3>
+            </div>
+
+            <div className="overview-card">
+              <HeartPulse />
+              <span>Health Status</span>
+              <h3>{resident.healthStatus}</h3>
+            </div>
+
+            <div className="overview-card">
+              <Utensils />
+              <span>Meal Plan</span>
+              <h3>7 Days</h3>
+            </div>
+
+            <div className="overview-card">
+              <CalendarDays />
+              <span>Appointments</span>
+              <h3>Upcoming</h3>
+            </div>
+          </div>
+
+          <ResidentOverview />
+
+          <HealthUpdates />
+
+          <MealInformation />
+
+          <VisitsAppointments />
+
+          <section className="family-card" id="activities">
+            <div className="section-heading">
+              <div>
+                <h2>Recent Activities</h2>
+                <p>Latest updates about your resident</p>
+              </div>
+            </div>
+
+            {activities.map((activity) => (
+              <div className="list-row" key={activity.title}>
+                <div>
+                  <strong>{activity.title}</strong>
+                  <p>{activity.time}</p>
+                </div>
+              </div>
+            ))}
+          </section>
+
+          <footer className="dashboard-footer">
+            © 2026 OLD_HOME | Care with dignity, every day.
+          </footer>
+        </div>
+      </main>
+    </div>
+  );
+}
