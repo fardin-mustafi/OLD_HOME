@@ -1,0 +1,77 @@
+.resident-home-page { display: flex; flex-direction: column; gap: 20px; animation: residentPageFade .25s ease; }
+@keyframes residentPageFade { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+.resident-welcome { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.resident-kicker { color: #78998a; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; }
+.resident-welcome h2 { margin: 8px 0; color: #234d3e; font-size: 29px; }
+.resident-welcome p { margin: 0; color: #87968f; font-size: 15px; }
+.resident-welcome-mark { display: flex; align-items: center; gap: 10px; padding: 14px 17px; border: 1px solid #dcebe0; border-radius: 12px; background: #f6fbf7; color: #39775e; font-size: 14px; font-weight: 700; }
+.resident-summary-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.resident-summary-card { min-width: 0; display: flex; align-items: center; gap: 14px; padding: 18px; border: 1px solid #e5ece8; border-radius: 12px; background: #fff; box-shadow: 0 3px 12px rgba(30,75,55,.035); }
+.resident-summary-icon { display: grid; width: 48px; height: 48px; min-width: 48px; place-items: center; border-radius: 12px; }
+.resident-meal-icon { background: #e4f2eb; color: #39775e; }
+.resident-medicine-icon { background: #edf2fb; color: #5479aa; }
+.resident-appointment-icon { background: #fff3e0; color: #a8752e; }
+.resident-summary-card div { display: flex; min-width: 0; flex-direction: column; gap: 5px; }
+.resident-summary-card small { color: #89968f; font-size: 10px; font-weight: 700; letter-spacing: .5px; }
+.resident-summary-card strong { overflow: hidden; color: #285a46; font-size: 16px; text-overflow: ellipsis; white-space: nowrap; }
+.resident-summary-card span:not(.resident-summary-icon) { color: #89968f; font-size: 12px; }
+.resident-home-columns { display: grid; grid-template-columns: 1.2fr .8fr; gap: 16px; }
+.resident-card { min-width: 0; padding: 20px; border: 1px solid #e5ece8; border-radius: 12px; background: #fff; box-shadow: 0 3px 12px rgba(30,75,55,.035); }
+.resident-card-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 15px; }
+.resident-card-heading h3 { margin: 5px 0 0; color: #315b4a; font-size: 18px; }
+.resident-card-heading > svg { color: #5b8975; }
+.resident-text-button { min-height: 40px; padding: 0 12px; border: 0; border-radius: 8px; background: #eaf4ef; color: #39775e; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+.resident-meal-list { display: flex; flex-direction: column; }
+.resident-meal-row { display: flex; align-items: center; gap: 12px; padding: 13px 0; border-top: 1px solid #edf1ee; }
+.resident-meal-time { width: 52px; min-width: 52px; color: #39775e; font-size: 13px; font-weight: 700; }
+.resident-meal-row > div { flex: 1; min-width: 0; }
+.resident-meal-row strong,.resident-meal-row > div span { display: block; }
+.resident-meal-row strong { overflow: hidden; color: #365d4b; font-size: 14px; text-overflow: ellipsis; white-space: nowrap; }
+.resident-meal-row > div span { margin-top: 4px; color: #89968f; font-size: 11px; }
+.resident-meal-status { padding: 6px 9px; border-radius: 20px; background: #edf7f1; color: #438568; font-size: 10px; font-weight: 700; white-space: nowrap; }
+.resident-meal-status-planned { background: #fff2dc; color: #a77a31; }
+.resident-meal-status-preparing { background: #e9f1fc; color: #4873ad; }
+.resident-empty { padding: 20px 10px; margin: 0; color: #89968f; text-align: center; font-size: 13px; line-height: 1.5; }
+.resident-next-appointment .resident-card-heading { color: #5b8975; }
+.resident-appointment-detail { display: flex; flex-direction: column; gap: 9px; padding: 16px; border: 1px solid #e5ece8; border-radius: 10px; background: #f8faf8; }
+.resident-appointment-date { color: #39775e; font-size: 12px; font-weight: 700; }
+.resident-appointment-detail strong { color: #315b4a; font-size: 17px; }
+.resident-appointment-detail > span:not(.resident-appointment-date) { color: #71837a; font-size: 13px; }
+.resident-appointment-detail small { color: #89968f; font-size: 11px; line-height: 1.4; }
+.resident-next-appointment > .resident-text-button { margin-top: 12px; }
+.resident-mood-card { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; padding: 18px 20px; border: 1px solid #dcebe0; border-radius: 12px; background: #f8fcf9; }
+.resident-mood-title { display: flex; flex: 1; min-width: 240px; align-items: center; gap: 12px; }
+.resident-mood-icon { display: grid; width: 44px; height: 44px; min-width: 44px; place-items: center; border-radius: 12px; background: #e4f2eb; color: #39775e; }
+.resident-mood-title h3 { margin: 0 0 5px; color: #315b4a; font-size: 16px; }
+.resident-mood-title p { margin: 0; color: #89968f; font-size: 11px; }
+.resident-mood-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.resident-mood-options button { min-width: 74px; min-height: 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border: 1px solid #dce8df; border-radius: 9px; background: #fff; color: #527467; font: inherit; font-size: 11px; cursor: pointer; }
+.resident-mood-options button:first-letter { font-size: 20px; }
+.resident-mood-options button.resident-mood-selected { border-color: #39775e; background: #eaf4ef; color: #285a46; font-weight: 700; }
+.resident-mood-saved,.resident-error { display: flex; width: 100%; align-items: center; gap: 7px; margin: 0; color: #39775e; font-size: 11px; }
+.resident-error { color: #b94a42; }
+.resident-emergency-banner { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 17px 19px; border: 1px solid #f0d7d2; border-radius: 12px; background: #fff8f6; }
+.resident-emergency-banner > div { display: flex; align-items: center; gap: 12px; }
+.resident-emergency-symbol { display: grid; width: 45px; height: 45px; min-width: 45px; place-items: center; border-radius: 12px; background: #fde8e4; color: #c45b50; }
+.resident-emergency-banner strong,.resident-emergency-banner span:not(.resident-emergency-symbol) { display: block; }
+.resident-emergency-banner strong { color: #89564d; font-size: 15px; }
+.resident-emergency-banner span:not(.resident-emergency-symbol) { margin-top: 4px; color: #a38c85; font-size: 12px; }
+.resident-emergency-banner button { min-height: 48px; padding: 0 17px; border: 0; border-radius: 8px; background: #b94a42; color: #fff; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.resident-emergency-banner button:hover { background: #9f3d37; }
+@media (max-width: 1050px) { .resident-summary-grid { grid-template-columns: 1fr 1fr; } .resident-home-columns { grid-template-columns: 1fr; } }
+@media (max-width: 650px) {
+  .resident-welcome { align-items: flex-start; flex-direction: column; }
+  .resident-welcome h2 { font-size: 25px; }
+  .resident-summary-grid { grid-template-columns: 1fr; gap: 9px; }
+  .resident-summary-card { padding: 15px; }
+  .resident-card { padding: 15px; }
+  .resident-card-heading { align-items: flex-start; }
+  .resident-meal-row { flex-wrap: wrap; }
+  .resident-meal-status { margin-left: 64px; }
+  .resident-mood-card { align-items: flex-start; flex-direction: column; padding: 15px; }
+  .resident-mood-title { min-width: 0; }
+  .resident-mood-options { width: 100%; }
+  .resident-mood-options button { flex: 1; min-width: 62px; }
+  .resident-emergency-banner { align-items: stretch; flex-direction: column; }
+  .resident-emergency-banner button { width: 100%; }
+}
