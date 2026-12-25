@@ -1,0 +1,53 @@
+.reception-profile-page { width: 100%; color: #294e40; }
+.reception-profile-heading { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-bottom: 23px; }
+.reception-profile-heading h2 { margin: 8px 0; color: #204e3d; font-size: 25px; }
+.reception-profile-heading p { margin: 0; color: #899990; font-size: 12px; }
+.reception-profile-banner { display: flex; align-items: center; gap: 18px; padding: 25px; margin-bottom: 20px; border: 1px solid #e4ece7; border-radius: 12px; background: #fff; }
+.reception-profile-avatar { width: 75px; height: 75px; flex-shrink: 0; display: grid; place-items: center; border-radius: 50%; background: #e7f1e9; color: #347a58; font-size: 30px; font-weight: 750; }
+.reception-profile-banner-info h3 { margin: 0 0 6px; color: #285740; font-size: 20px; }
+.reception-profile-banner-info p { margin: 0 0 9px; color: #82968a; font-size: 12px; }
+.reception-employee-tag { display: flex; align-items: center; gap: 6px; color: #52816a; font-size: 10px; }
+.reception-profile-verified { display: flex; align-items: center; gap: 6px; margin-left: auto; padding: 9px 12px; border-radius: 20px; background: #e9f5ed; color: #347a58; font-size: 10px; font-weight: 650; }
+.reception-profile-card { padding: 24px; margin-bottom: 20px; border: 1px solid #e5ece7; border-radius: 12px; background: #fff; box-shadow: 0 3px 12px rgba(20,70,55,.035); }
+.reception-profile-section-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 23px; padding-bottom: 16px; border-bottom: 1px solid #edf1ee; color: #4d8062; }
+.reception-profile-section-heading h3 { margin: 0 0 6px; color: #315a42; font-size: 16px; }
+.reception-profile-section-heading p { margin: 0; color: #93a097; font-size: 10px; }
+.reception-profile-info-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.reception-profile-info-item { min-width: 0; display: flex; align-items: center; gap: 12px; }
+.reception-profile-info-icon { width: 40px; height: 40px; flex-shrink: 0; display: grid; place-items: center; border-radius: 9px; background: #edf5ef; color: #4b8563; }
+.reception-profile-info-icon svg { width: 18px; }
+.reception-profile-info-item span,.reception-profile-info-item strong { display: block; overflow-wrap: anywhere; }
+.reception-profile-info-item span { margin-bottom: 5px; color: #96a198; font-size: 10px; }
+.reception-profile-info-item strong { color: #42644e; font-size: 12px; }
+.reception-security-row { display: flex; align-items: center; gap: 13px; }
+.reception-security-icon { width: 45px; height: 45px; display: grid; place-items: center; flex-shrink: 0; border-radius: 10px; background: #edf5ef; color: #4b8563; }
+.reception-security-info { flex: 1; min-width: 0; }
+.reception-security-info strong,.reception-security-info span { display: block; }
+.reception-security-info strong { margin-bottom: 5px; color: #385f48; font-size: 12px; }
+.reception-security-info span { color: #91a096; font-size: 10px; }
+.reception-password-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 17px; border: 0; border-radius: 7px; background: #edf5ef; color: #347a58; font-size: 11px; font-weight: 650; cursor: pointer; }
+.reception-password-form { display: flex; flex-direction: column; gap: 16px; max-width: 550px; padding: 20px; margin-top: 22px; border: 1px solid #e5ece7; border-radius: 9px; background: #fafcfb; }
+.reception-password-form h4 { margin: 0 0 4px; color: #315a42; font-size: 15px; }
+.reception-password-label { display: flex; flex-direction: column; gap: 7px; color: #486b55; font-size: 11px; font-weight: 650; }
+.reception-password-input { position: relative; display: flex; align-items: center; }
+.reception-password-input input { width: 100%; min-width: 0; box-sizing: border-box; padding: 12px 43px 12px 12px; border: 1px solid #dfe9e2; border-radius: 7px; outline: none; background: #fbfdfc; color: #345b48; font-family: inherit; font-size: 11px; }
+.reception-password-input input:focus { border-color: #70a486; }
+.reception-password-input button { position: absolute; right: 10px; display: grid; place-items: center; border: 0; background: transparent; color: #799486; cursor: pointer; }
+.reception-password-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 2px; }
+.reception-password-cancel,.reception-password-save { min-height: 40px; display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 0 16px; border-radius: 7px; font-size: 11px; font-weight: 650; cursor: pointer; }
+.reception-password-cancel { border: 1px solid #dfe9e2; background: white; color: #668073; }
+.reception-password-save { border: 0; background: #347a58; color: white; }
+.reception-security-note { display: flex; align-items: center; gap: 8px; padding: 13px; margin-top: 20px; border-radius: 7px; background: #f2f7f3; color: #668371; font-size: 10px; }
+
+@media (max-width: 750px) { .reception-profile-info-grid { grid-template-columns: 1fr; } .reception-profile-verified { display: none; } }
+@media (max-width: 500px) {
+  .reception-profile-heading { align-items: flex-start; flex-direction: column; }
+  .reception-profile-banner { padding: 17px; }
+  .reception-profile-avatar { width: 55px; height: 55px; font-size: 22px; }
+  .reception-profile-banner-info h3 { font-size: 15px; }
+  .reception-profile-card { padding: 16px; }
+  .reception-security-row { flex-wrap: wrap; }
+  .reception-password-button { width: 100%; }
+  .reception-password-actions { flex-direction: column; }
+  .reception-password-actions button { width: 100%; }
+}
